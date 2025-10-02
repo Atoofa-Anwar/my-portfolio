@@ -1,0 +1,388 @@
+*{
+    margin:0;
+    padding:0;
+}
+.sidebar{
+    background-color:grey;
+    border-color:aliceblue;
+    width:20vw;
+    height: 100vh;
+    padding:50px;
+    width:434px;
+    
+}
+.sidebar li{
+    font-size: 30px;
+    list-style: none;
+    padding:33px;
+}
+.sidebar li a{
+    text-decoration: none;
+    color: white;
+}
+.main{
+    background-color:black;
+    width: 90vw;
+}
+.container{
+    display:flex;
+
+}
+.infocontainer{
+    background-color:black;
+    
+    width:60vw;
+    margin: 144px auto;
+    height: 100vh;
+    display: flex;
+    justify-content: space-around;
+}
+
+.devinfo{
+    display: flex;
+    justify-content: left;
+    flex-direction: column;
+    background-color: black;
+}
+    
+    .hello{
+        font-size: 45px;
+        font-family: Arial, Helvetica, sans-serif;
+        font-weight: 200;
+        color: bisque;
+    }
+    .name{
+        font-size: 45px;
+        font-weight: 200;
+        font-family: Arial, Helvetica, sans-serif;
+        color: bisque;
+    }
+    .about{
+        font-size: 20px;
+        font-family: fantasy;
+        margin: 25px;
+        color: bisque;
+    }
+  .devpic{
+    display: flex;
+    margin-left: 550px;
+  }  
+    
+.devpic img{
+    width: 365px;
+    height: 50vh;
+    justify-content: left;
+    align-content:Right;
+    border-radius: 1rem;
+    
+}
+.about p{
+    font-size: 20px;
+    font-family: fantasy;
+}
+.buttons{
+    margin-top: 34px;
+    display: grid;
+    grid-template-columns: 1fr;
+}
+.devinfo button{
+    padding: 9px , 14px;
+    border-radius: 22px;
+    color: white;
+    background-color: dodgerblue;
+    font-weight: bold;
+    font-size: 21px;
+    margin: 0,3px;
+    cursor: pointer;
+}
+.contactform{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    
+    
+
+}
+.contactform h1{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    text-align: center;
+    padding: 0 34px;
+    padding-top: 144px;
+}
+.contactform form div{
+    padding: 27px 0;
+    display: flex;
+    flex-direction: column;
+    
+}
+.contactform form div input{
+    width: 16vw;
+    border-radius:5px;
+    margin:6px;
+    padding: 3px;
+}
+.contactform form div button{
+    width: 10vw;
+    border-radius:5px;
+    margin:6px;
+    padding: 3px;
+    border: 0cqb;
+}
+
+.btn:hover{
+
+
+    color: white;
+    background-color:skyblue;
+}
+.Social-links {
+  flex: 0.5;
+  background: #007bff;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.Social-links h2 {
+  margin-bottom: 20px;
+}
+
+.Social-links a {
+  color: white;
+  font-size: 30px;
+  margin: 10px;
+}
+.skills-container {
+  width: 80%;
+  margin: 50px auto;
+}
+
+.skills-container h1 {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.skill-bar {
+  margin: 15px 0;
+}
+
+.skill-bar p {
+  margin: 5px 0;
+  font-weight: bold;
+}
+
+.progress {
+  background: #e0e0e0;
+  border-radius: 20px;
+  overflow: hidden;
+
+}
+
+.progress-fill {
+  background: #007bff;
+  color: white;
+  padding: 5px;
+  text-align: right;
+  border-radius: 20px;
+}
+.skills-container{
+    background-color: black;
+    color: white;
+}
+
+
+
+.intro {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(120deg, #007bff, #00d4ff);
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+
+.intro-text h1 {
+  font-size: 48px;
+  margin-bottom: 15px;
+}
+
+.intro-text h1 span {
+  color: yellow;
+}
+
+.intro-text h2 {
+  font-size: 28px;
+  margin-bottom: 20px;
+  font-weight: 400;
+}
+
+.intro-text p {
+  font-size: 18px;
+  max-width: 600px;
+  margin: 0 auto 25px;
+  line-height: 1.6;
+}
+
+.btn {
+  display: inline-block;
+  padding: 12px 30px;
+  background: #fff;
+  color: #007bff;
+  border-radius: 30px;
+  font-weight: bold;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: #f1f1f1;
+  color: #0056b3;
+}
+
+.certificates {
+  padding: 50px;
+  background: #f9f9f9;
+  text-align: center;
+}
+
+.certificates h2 {
+  font-size: 32px;
+  margin-bottom: 30px;
+  color: #333;
+}
+
+.certi-container {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.certi-card {
+  background: white;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  padding: 10px;
+  width: 200px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.certi-card img {
+  width: 100%;
+  height: auto;
+  border-radius: 5px;
+}
+
+.certi-card p {
+  margin-top: 10px;
+  font-size: 14px;
+  color: #555;
+}
+.devpic{
+  display: flex;
+}
+@media screen and (max-width:768px){
+  .buttons a {
+    grid-template-columns: repeat(2,1fr);
+    
+    
+
+  }
+}
+
+
+
+
+/*home*/
+*{
+  margin: 0;
+  box-sizing: border-box;
+}
+
+
+.main{
+    
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height:100vh;
+    width:100%;
+}
+.card{
+    height: 50vh;
+    width: 70vh;
+    border-radius: 2rem;
+    background-color: ghostwhite;
+    margin-top: 200px;
+    box-sizing: border-box;
+    
+
+}
+.pr{
+    background:linear-gradient(to bottom,rgb(252, 11, 172),rgb(67, 12, 49));
+    height: 25vh;
+    width: 100%;
+    border-radius: 2rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.lik{
+    background-color: ghostwhite;
+    height: 20vh;
+    width: 100%;
+    
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    align-content: center;
+    flex-direction: column;
+}
+.lik h1{
+    color: darkviolet;
+    font-weight: bolder;
+    font-size: larger;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    background-color: ghostwhite;
+    
+    
+}
+ .icons{
+    background-color: ghostwhite;
+    color: rgb(244, 16, 195);
+    align-items: center;
+    align-content: center;
+    display: inline-flex;
+    
+    border-radius: 2rem;
+    justify-content: space-around;
+    margin-left: 50px;
+    gap: 30px;
+
+}
+.lik hr{
+    
+    border: 2px solid  rgb(239, 15, 180);
+    background-color: ghostwhite;
+    width: 40vh;
+    margin-top: 20px;
+    
+}
+.pr .pic{
+    margin-top: 15vh;
+    height: 18vh;
+    width: 18vh;
+    border: 4px solid color(white);
+    border-radius: 50%;
+}
+.pr .pic img{
+    height: 100%;
+    width: 100%;
+    border-radius: 50%;
+    object-fit: cover;
+
+}
+
+
